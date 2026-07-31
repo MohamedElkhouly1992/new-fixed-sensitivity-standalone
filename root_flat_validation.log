@@ -1,0 +1,12 @@
+INSTALLATION VALIDATION PASSED
+{
+  "results_dir": "/tmp/hvac_sensitivity_smoke_dk644f1s/HVAC_v3_smoke_test_20260731_164847_c9fa30/results",
+  "zip_path": "/tmp/hvac_sensitivity_smoke_dk644f1s/HVAC_v3_smoke_test_20260731_164847_c9fa30/HVAC_v3_smoke_test_20260731_164847_c9fa30_results.zip",
+  "counts": {
+    "pending": 0,
+    "running": 0,
+    "completed": 2,
+    "failed": 0,
+    "total": 2
+  }
+}
